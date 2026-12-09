@@ -1,6 +1,10 @@
+![Black-and-white manga artwork, a close-up of a character’s eye](assets/japanese-profile-banner.webp)
+
 # sasser
 
 ![Backend systems · Workflow automation · Defensive security](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2100&pause=1300&color=517FB6&width=420&height=42&repeat=false&lines=Backend%20systems%3BWorkflow%20automation%3BDefensive%20security%3BBackend%20%C2%B7%20Automation%20%C2%B7%20Blue%20Team)
+
+<sub lang="ja">作る ・ 整える ・ 守る</sub>
 
 [Focus](#focus) · [Approach](#approach) · [Technologies](#technologies) · [SystemManager](#systemmanager)
 
